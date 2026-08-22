@@ -1,4 +1,3 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21601467.svg)](https://doi.org/10.5281/zenodo.21601467)
 # B2B Price Waterfall Calculator — Excel Template
 
 Model how list price becomes invoice price, pocket price and pocket margin after customer discounts, promotional discounts, concessions, customer rebates, vendor incentives and cost.
