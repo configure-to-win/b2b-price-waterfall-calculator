@@ -1,4 +1,4 @@
-[Back to README](../README.md) · [Open the Excel workbook](../template/b2b-price-waterfall-calculator-template.xlsx) · [Use the online calculator](https://configure.win/resources/price-waterfall-calculator)
+[Back to README](../README.md) · [Open the Excel workbook](../template/b2b-price-waterfall-calculator-template.xlsx) · [Use the online B2B Price Waterfall Calculator](https://configure.win/resources/price-waterfall-calculator)
 
 # Methodology
 
