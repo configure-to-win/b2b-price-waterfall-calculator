@@ -1,15 +1,15 @@
 # B2B Price Waterfall Calculator — Excel Template
 
-Model how list price becomes invoice price, pocket price and pocket margin after customer discounts, promotional discounts, concessions, customer rebates, vendor incentives and cost.
+Trace a B2B deal from list price to invoice price, pocket price and pocket margin. See how discounts, concessions, customer rebates, costs and expected vendor incentives affect the deal.
 
-This workbook accompanies the [B2B Price Waterfall Calculator by Configure to WIN](https://configure.win/resources/price-waterfall-calculator), where you can model the same deal economics online using an aggregated deal.
+Use the Excel workbook to model one deal, compare multiple deals or analyse a quote with multiple lines and vendors. The online calculator uses the same calculation definitions for one aggregated deal.
 
 ## Get the tool
 
-- [Download the latest Excel release](../../releases/latest)
-- [Open the Excel workbook](template/b2b-price-waterfall-calculator-template.xlsx)
-- [Use the online calculator](https://configure.win/resources/price-waterfall-calculator)
-- [Read the calculation methodology](docs/methodology.md)
+- [Download the Excel price waterfall calculator](https://github.com/configure-to-win/b2b-price-waterfall-calculator/releases/latest)
+- [Preview the Excel workbook on GitHub](template/b2b-price-waterfall-calculator-template.xlsx)
+- [Use the online B2B Price Waterfall Calculator](https://configure.win/resources/price-waterfall-calculator)
+- [Read the price waterfall calculation methodology](docs/methodology.md)
 
 ## What this workbook calculates
 
@@ -339,6 +339,14 @@ The example also reconciles the aggregate waterfall to three fictional lines:
 
 The values are illustrative only. They are not customer data, benchmark data, advice, target values or a recommended policy.
 
+## From pocket margin to quote approval
+
+The worked example shows how concessions, customer rebates and an expected vendor incentive change pocket margin, and how the result compares with a threshold you set. Use the [price waterfall analysis guide](https://configure.win/resources/price-waterfall-analysis) to interpret those movements and compare similar deals.
+
+- **Define the margin your team reviews.** Use [custom margin calculations](https://configure.win/custom-cpq-margin-calculations) to see how Configure to WIN calculates expected pocket margin using your sales, costs, rebates and vendor incentives.
+- **Build a reusable pricing model.** Use [custom pricing calculations](https://configure.win/custom-cpq-pricing-calculations) to build your own formulas at product and quote level.
+- **Decide which exceptions need review.** Use [configurable quote approval rules](https://configure.win/configurable-cpq-quote-approval-rules) to route quotes to the responsible approval group when calculated margin falls below a threshold you configure.
+
 ## Calculation guidance
 
 For consistent results:
@@ -380,6 +388,6 @@ When reusing or adapting the workbook or documentation, follow the attribution a
 
 ## About Configure to WIN
 
-Configure to WIN develops tools and software for B2B quote control, pricing governance, commercial calculation and approval management.
+[Configure to WIN](https://configure.win/) provides configurable CPQ for B2B teams with complex pricing calculations and approval requirements.
 
-Learn more at [Configure to WIN](https://configure.win/).
+Explore [configurable CPQ for complex B2B pricing](https://configure.win/custom-cpq-software-for-complex-pricing) to see how your own calculation models can drive quote validation and approval rules.
