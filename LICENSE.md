@@ -30,7 +30,7 @@ License and indicate whether changes were made.
 The following attribution is preferred:
 
 > B2B Price Waterfall Calculator by Configure to WIN  
-> https://configure.win/resources/price-waterfall-calculator  
+> https://configuretowin.com/resources/price-waterfall-calculator  
 > Licensed under CC BY 4.0.
 
 This preferred format is provided for convenience. Attribution may be provided
