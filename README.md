@@ -8,7 +8,7 @@ Use the Excel workbook to model one deal, compare multiple deals or analyse a qu
 
 - [Download the Excel price waterfall calculator](https://github.com/configure-to-win/b2b-price-waterfall-calculator/releases/latest)
 - [Preview the Excel workbook on GitHub](template/b2b-price-waterfall-calculator-template.xlsx)
-- [Use the online B2B Price Waterfall Calculator](https://configure.win/resources/price-waterfall-calculator)
+- [Use the online B2B Price Waterfall Calculator](https://configuretowin.com/resources/price-waterfall-calculator)
 - [Read the price waterfall calculation methodology](docs/methodology.md)
 
 ## What this workbook calculates
@@ -341,11 +341,11 @@ The values are illustrative only. They are not customer data, benchmark data, ad
 
 ## From pocket margin to quote approval
 
-The worked example shows how concessions, customer rebates and an expected vendor incentive change pocket margin, and how the result compares with a threshold you set. Use the [price waterfall analysis guide](https://configure.win/resources/price-waterfall-analysis) to interpret those movements and compare similar deals.
+The worked example shows how concessions, customer rebates and an expected vendor incentive change pocket margin, and how the result compares with a threshold you set. Use the [price waterfall analysis guide](https://configuretowin.com/resources/price-waterfall-analysis) to interpret those movements and compare similar deals.
 
-- **Define the margin your team reviews.** Use [custom margin calculations](https://configure.win/custom-cpq-margin-calculations) to see how Configure to WIN calculates expected pocket margin using your sales, costs, rebates and vendor incentives.
-- **Build a reusable pricing model.** Use [custom pricing calculations](https://configure.win/custom-cpq-pricing-calculations) to build your own formulas at product and quote level.
-- **Decide which exceptions need review.** Use [configurable quote approval rules](https://configure.win/configurable-cpq-quote-approval-rules) to route quotes to the responsible approval group when calculated margin falls below a threshold you configure.
+- **Define the margin your team reviews.** Use [custom margin calculations](https://configuretowin.com/custom-cpq-margin-calculations) to see how Configure to WIN calculates expected pocket margin using your sales, costs, rebates and vendor incentives.
+- **Build a reusable pricing model.** Use [custom pricing calculations](https://configuretowin.com/custom-cpq-pricing-calculations) to build your own formulas at product and quote level.
+- **Decide which exceptions need review.** Use [configurable quote approval rules](https://configuretowin.com/configurable-cpq-quote-approval-rules) to route quotes to the responsible approval group when calculated margin falls below a threshold you configure.
 
 ## Calculation guidance
 
@@ -388,6 +388,6 @@ When reusing or adapting the workbook or documentation, follow the attribution a
 
 ## About Configure to WIN
 
-[Configure to WIN](https://configure.win/) provides configurable CPQ for B2B teams with complex pricing calculations and approval requirements.
+[Configure to WIN](https://configuretowin.com/) provides configurable CPQ for B2B teams with complex pricing calculations and approval requirements.
 
-Explore [configurable CPQ for complex B2B pricing](https://configure.win/custom-cpq-software-for-complex-pricing) to see how your own calculation models can drive quote validation and approval rules.
+Explore [configurable CPQ for complex B2B pricing](https://configuretowin.com/custom-cpq-software-for-complex-pricing) to see how your own calculation models can drive quote validation and approval rules.
